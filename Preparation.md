@@ -1,18 +1,20 @@
-## 1.1 Create a new WPF Application project
+Before [[using TinyLittleMvvm|Usage]], you first have to create a new WPF application.
+
+## 1 Create a new WPF Application project
 
 We need to start somewhere, don't we?
 
-## 1.2 Delete the `MainWindow` class
+## 2 Delete the `MainWindow` class
 
 We'll re-create the main window and its view model later.
 
 Additionally, remove the `StartupUri` attribute from the `Application` element in `App.xaml`.
 
-## 1.3 Add the *MahApps.Metro* NuGet package
+## 3 Add the *MahApps.Metro* NuGet package
 
     Install-Package MahApps.Metro
 
-## 1.4 Add *MahApps.Metro* resources to your `app.xaml`
+## 4 Add *MahApps.Metro* resources to your `app.xaml`
 
 Just following [MahApps.Metro's quick start guide](http://mahapps.com/guides/quick-start.html) here:
 
