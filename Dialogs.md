@@ -6,7 +6,7 @@ Both classes have a `Task` property, allowing the code to wait for the dialog to
 
 ### The view
 
-First, the view of the dialog, `SampleDialogView.xaml`
+First, the view of the dialog, `SampleDialogView.xaml`, inherits from MahApps.Metro's `BaseMetroDialog`:
 ```XML
 <Dialogs:BaseMetroDialog
   x:Class="TinyLittleMvvm.Demo.Views.SampleDialogView"
