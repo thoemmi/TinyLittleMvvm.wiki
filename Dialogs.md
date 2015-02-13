@@ -91,7 +91,7 @@ public class SampleDialogViewModel : DialogViewModel<string> {
 ```
 When the `OkCommand` is invoked, `OnOk` calls the base class' `Close`, passing the content of the text box.
 
-### Showing the dialogs
+### Showing the dialog
 
 To display the dialog, you need an instance of `IDialogManager` (by injection) and call
 
