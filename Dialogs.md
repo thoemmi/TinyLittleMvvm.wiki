@@ -1,4 +1,4 @@
-TinyLittleMvvm provides the classes `DialogViewModel` and `DialogViewModel<TResult>`. The first class is the base class for view models of dialogs which do not have an result but simply close. The latter allows the implementor to specify the return type of the dialog.
+**TinyLittleMvvm** provides the classes `DialogViewModel` and `DialogViewModel<TResult>`. The first class is the base class for view models of dialogs which do not have an result but simply close. The latter allows the implementor to specify the return type of the dialog.
 
 Both classes have a `Task` property, allowing the code to wait for the dialog to close. The view model itself closes the dialog by calling `Close`, which completes the `Task` property.
 
