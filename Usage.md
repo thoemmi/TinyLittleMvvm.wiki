@@ -34,24 +34,9 @@ Since we're using `MahApps.Metro`, change the base class to `MetroWindow`. Your 
 
 ## 4 Add the bootstrapper
 
-Add a class `AppBootstrapper` inheriting `BootstrapperBase<MainViewModel>`. Override the `GetLogFolder()` method to return the folder where log files should be saved. I always implement it as follows:   
-
-```C#
-protected override string GetLogFolder() {
-    var logFolder = Path.Combine(
-        Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-        Assembly.GetEntryAssembly().GetName().Name,
-        "Logs");
-
-    if (!Directory.Exists(logFolder)) {
-        Directory.CreateDirectory(logFolder);
-    }
-
-    return logFolder;
-}
-```
-
-The next step is to register your view and your view model to the Autofac container. Just override the `ConfigureContainer()` method like this:
+Add a class `AppBootstrapper` inheriting `BootstrapperBase<MainViewModel>` and
+register your view and your view model to the Autofac container. Just override
+the `ConfigureContainer()` method like this:
 
 ```C#
 protected override void ConfigureContainer(ContainerBuilder builder) {
